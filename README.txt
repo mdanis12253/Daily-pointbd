@@ -1,13 +1,9 @@
-Daily Point BD V4 - 12-category information bank
+Daily Point BD V5 - Fixed search + 12 category information bank
 
-12 categories, 36 starter FAQs:
-Passport, Birth Registration, Education & Certificates, Study, Agriculture,
-Jobs, Health, Business, Transport, Land & Property, Social Services, Digital Services.
+Includes 36 starter FAQ entries across 12 categories.
+Upload ALL files and the assets folder to the ROOT of the GitHub Pages repository.
+Replace existing files with the same names, then commit changes.
 
-Upload all files in this folder to the ROOT of the GitHub Pages repository.
-Keep assets/icon.svg inside assets/.
-
-IMPORTANT: This is a static FAQ/search site, not generative AI and not a government service.
-Information can change. Check linked official sources before acting.
-Do not enter NID, passport numbers, OTPs, passwords or sensitive documents.
-No user question is transmitted or stored by this version.
+This is a static FAQ search website, not generative AI or a government service.
+Information can change. Verify current rules, fees and documents with official sources.
+Never enter or share NID, passport numbers, OTPs, passwords or sensitive documents.

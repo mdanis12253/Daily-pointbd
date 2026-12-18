@@ -456,11 +456,38 @@ const DATA = [
   }
 ];
 
-const $=s=>document.querySelector(s), norm=s=>s.toLocaleLowerCase("bn").replace(/[।!?؟,;:]/g," ").replace(/\s+/g," ").trim();
-function render(items,title){$("#resultTitle").textContent=title;const box=$("#answers");box.innerHTML="";if(!items.length){box.innerHTML='<div class="empty">এই প্রশ্নের সঙ্গে মেলে এমন উত্তর এখনো আমাদের তথ্যভান্ডারে নেই। অন্য শব্দে খুঁজুন অথবা সরকারি তথ্যসূত্রে যোগাযোগ করুন।</div>';return;}items.forEach(x=>{const el=document.createElement("article");el.className="answer";const h=document.createElement("h3");h.textContent=x.q;const p=document.createElement("p");p.textContent=x.a;const s=document.createElement("div");s.className="source";s.textContent="বিষয়: "+x.cat;if(x.url){s.append(document.createTextNode(" · সরকারি তথ্যসূত্র: "));const a=document.createElement("a");a.href=x.url;a.target="_blank";a.rel="noopener noreferrer";a.textContent="সরকারি ওয়েবসাইট খুলুন";s.append(a);}el.append(h,p,s);box.append(el);});}
-function search(){const q=norm($("#question").value);if(!q){render(DATA.slice(0,12),"জনপ্রিয় প্রশ্ন ও উত্তর");return;}const terms=q.split(" ").filter(Boolean);const hits=DATA.map(x=>{const hay=norm(x.q+" "+x.cat+" "+x.keys.join(" "));let score=0;terms.forEach(w=>{if(hay.includes(w))score+=w.length>2?2:1});return {x,score}}).filter(o=>o.score>0).sort((a,b)=>b.score-a.score).map(o=>o.x);render(hits,"আপনার প্রশ্নের সম্ভাব্য উত্তর");}
-$("#ask").addEventListener("click",search);$("#question").addEventListener("keydown",e=>{if(e.key==="Enter")search()});
-$("#categories").innerHTML=[...new Set(DATA.map(x=>x.cat))].map(c=>{const x=DATA.find(y=>y.cat===c);return `<button class="cat" data-cat="${c}"><span>${x.icon}</span>${c}</button>`}).join("");
-$("#categories").addEventListener("click",e=>{const b=e.target.closest("[data-cat]");if(b){$("#question").value=b.dataset.cat;render(DATA.filter(x=>x.cat===b.dataset.cat),b.dataset.cat+" বিষয়ে তথ্য");}});
-$("#year").textContent=new Date().getFullYear();render(DATA.slice(0,12),"জনপ্রিয় প্রশ্ন ও উত্তর");
+const $=s=>document.querySelector(s);
+const norm=s=>String(s||"").toLocaleLowerCase("bn").replace(/[।!?؟,;:]/g," ").replace(/\s+/g," ").trim();
+function render(items){
+  const box=$("#results"); box.innerHTML="";
+  if(!items.length){box.innerHTML='<article class="answer"><h3>উত্তর পাওয়া যায়নি</h3><p>এই প্রশ্নের সঙ্গে মেলে এমন তথ্য এখনো আমাদের তথ্যভান্ডারে নেই। অন্য শব্দে খুঁজুন অথবা সংশ্লিষ্ট সরকারি ওয়েবসাইট দেখুন।</p></article>';return;}
+  items.forEach(x=>{
+    const el=document.createElement("article"); el.className="answer";
+    const h=document.createElement("h3"); h.textContent=x.q;
+    const p=document.createElement("p"); p.textContent=x.a;
+    const s=document.createElement("div"); s.className="source"; s.textContent="বিষয়: "+x.cat;
+    if(x.url){s.append(document.createTextNode(" · সরকারি তথ্যসূত্র: "));const a=document.createElement("a");a.href=x.url;a.target="_blank";a.rel="noopener noreferrer";a.textContent="সরকারি ওয়েবসাইট খুলুন";s.append(a);}
+    el.append(h,p,s);box.append(el);
+  });
+}
+function runSearch(){
+  const q=norm($("#q").value);
+  if(!q){render([]);return;}
+  const terms=q.split(" ").filter(Boolean);
+  const hits=DATA.map(x=>{
+    const hay=norm([x.q,x.cat,...x.keys].join(" "));
+    let score=0; terms.forEach(w=>{if(hay.includes(w))score+=w.length>2?2:1;});
+    return {x,score};
+  }).filter(o=>o.score>0).sort((a,b)=>b.score-a.score).map(o=>o.x);
+  render(hits);
+}
+$("#q").addEventListener("keydown",e=>{if(e.key==="Enter")runSearch();});
+$("#q").addEventListener("input",()=>{if(!$("#q").value.trim())$("#results").innerHTML="";});
+$("#clear").addEventListener("click",()=>{$("#q").value="";$("#results").innerHTML="";});
+const cats=[...new Set(DATA.map(x=>x.cat))];
+$("#grid").innerHTML=cats.map(c=>{const x=DATA.find(y=>y.cat===c);return `<button class="category" type="button" data-cat="${c}"><span>${x.icon}</span><b>${c}</b></button>`;}).join("");
+$("#grid").addEventListener("click",e=>{const b=e.target.closest("[data-cat]");if(!b)return;$("#q").value=b.dataset.cat;render(DATA.filter(x=>x.cat===b.dataset.cat));document.querySelector("#ask").scrollIntoView({behavior:"smooth"});});
+$("#year").textContent=new Date().getFullYear();
+const menu=$("#menu"); if(menu)menu.addEventListener("click",()=>$("#nav").classList.toggle("open"));
+const lang=$("#lang"); if(lang)lang.addEventListener("click",()=>alert("ইংরেজি সংস্করণ পরবর্তী আপডেটে যোগ করা হবে।"));
 if("serviceWorker" in navigator && location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
