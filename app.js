@@ -1008,3 +1008,45 @@ $("#year").textContent=new Date().getFullYear();
 const menu=$("#menu"); if(menu)menu.addEventListener("click",()=>$("#nav").classList.toggle("open"));
 const lang=$("#lang"); if(lang)lang.addEventListener("click",()=>alert("ইংরেজি সংস্করণ পরবর্তী আপডেটে যোগ করা হবে।"));
 if("serviceWorker" in navigator && location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+
+
+// Bangladesh: 64 districts, shown as one direct searchable list.
+const DISTRICTS = [
+"ঢাকা","গাজীপুর","নারায়ণগঞ্জ","নরসিংদী","মুন্সীগঞ্জ","মানিকগঞ্জ","মাদারীপুর","শরীয়তপুর","গোপালগঞ্জ","ফরিদপুর","কিশোরগঞ্জ","টাঙ্গাইল","রাজবাড়ী",
+"চট্টগ্রাম","কক্সবাজার","কুমিল্লা","ব্রাহ্মণবাড়িয়া","চাঁদপুর","ফেনী","নোয়াখালী","লক্ষ্মীপুর","খাগড়াছড়ি","রাঙামাটি","বান্দরবান",
+"রাজশাহী","নাটোর","নওগাঁ","চাঁপাইনবাবগঞ্জ","পাবনা","সিরাজগঞ্জ","বগুড়া","জয়পুরহাট",
+"খুলনা","বাগেরহাট","সাতক্ষীরা","যশোর","নড়াইল","মাগুরা","ঝিনাইদহ","কুষ্টিয়া","চুয়াডাঙ্গা","মেহেরপুর",
+"বরিশাল","পটুয়াখালী","ভোলা","বরগুনা","ঝালকাঠি","পিরোজপুর",
+"সিলেট","মৌলভীবাজার","হবিগঞ্জ","সুনামগঞ্জ",
+"রংপুর","দিনাজপুর","গাইবান্ধা","কুড়িগ্রাম","লালমনিরহাট","নীলফামারী","পঞ্চগড়","ঠাকুরগাঁও",
+"ময়মনসিংহ","জামালপুর","শেরপুর","নেত্রকোনা"
+];
+const districtList=$("#districtList");
+const districtQ=$("#districtQ");
+const districtInfo=$("#districtInfo");
+let selectedDistrict="";
+function drawDistricts(){
+  const q=norm(districtQ.value);
+  const matches=DISTRICTS.filter(d=>!q||norm(d).includes(q));
+  districtList.innerHTML="";
+  if(!matches.length){districtList.innerHTML='<p class="no-result">এই নামে কোনো জেলা পাওয়া যায়নি। বানানটি পরীক্ষা করুন।</p>';return;}
+  matches.forEach(d=>{
+    const b=document.createElement("button");
+    b.type="button"; b.className="district-btn"+(selectedDistrict===d?" selected":"");
+    b.textContent=d; b.setAttribute("aria-pressed",String(selectedDistrict===d));
+    b.addEventListener("click",()=>selectDistrict(d));
+    districtList.append(b);
+  });
+}
+function selectDistrict(d){
+  selectedDistrict=d; drawDistricts();
+  districtInfo.innerHTML="";
+  const title=document.createElement("b"); title.textContent=d+" জেলা নির্বাচন করা হয়েছে";
+  const p=document.createElement("p"); p.textContent="এই জেলার নির্দিষ্ট অফিস, ঠিকানা ও সেবার তথ্য পরবর্তী আপডেটে যোগ করা হবে। আপাতত উপরের প্রশ্ন খোঁজার জায়গায় সাধারণ প্রশ্নের উত্তর খুঁজুন।";
+  const go=document.createElement("button"); go.type="button"; go.className="soft"; go.textContent="সাধারণ প্রশ্ন খুঁজুন";
+  go.addEventListener("click",()=>{document.querySelector("#ask").scrollIntoView({behavior:"smooth"});$("#q").focus();});
+  districtInfo.append(title,p,go);
+}
+districtQ.addEventListener("input",drawDistricts);
+$("#districtClear").addEventListener("click",()=>{districtQ.value="";drawDistricts();districtQ.focus();});
+drawDistricts();

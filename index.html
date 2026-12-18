@@ -6,11 +6,20 @@
 <title>Daily Point BD</title><link rel="manifest" href="manifest.json"><link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="styles.css">
 </head><body>
 <header><a class="brand" href="#"><b class="logo">DP</b><span><strong>Daily Point BD</strong><small>প্রতিদিনের প্রয়োজন, এক জায়গায়</small></span></a><div class="head-actions"><button id="lang" class="soft">EN</button><button id="menu" class="soft" aria-label="মেনু">☰</button></div></header>
-<nav id="nav"><a href="#services">সেবাসমূহ</a><a href="#ask">প্রশ্ন খুঁজুন</a><a href="#about">আমাদের সম্পর্কে</a></nav>
+<nav id="nav"><a href="#services">সেবাসমূহ</a><a href="#districts">৬৪ জেলা</a><a href="#ask">প্রশ্ন খুঁজুন</a><a href="#about">আমাদের সম্পর্কে</a></nav>
 <main>
 <section class="hero"><div><span class="eyebrow">বাংলাদেশের মানুষের জন্য</span><h1>প্রয়োজনীয় তথ্য ও সেবা <em>এক জায়গায়</em></h1><p>পাসপোর্ট, জন্মনিবন্ধন, সার্টিফিকেট, পড়াশোনা ও কৃষি বিষয়ে সহজ নির্দেশনা খুঁজুন।</p><a class="cta" href="#services">সেবা দেখুন ↓</a><p class="tiny">বাংলা • মোবাইল-প্রথম • নির্ভরযোগ্য উৎসভিত্তিক</p></div><div class="hero-art"><div class="hero-mark">বাংলাদেশ<small>সহজ তথ্য, সচেতন সিদ্ধান্ত</small></div></div></section>
 <section id="ask" class="ask-section"><span class="eyebrow">দ্রুত প্রশ্ন খুঁজুন</span><h2>আপনার কী জানতে হবে?</h2><p>প্রশ্ন বা বিষয় লিখুন—আমাদের সংরক্ষিত নির্দেশনা থেকে মিল খুঁজে দেখাবে।</p><div class="searchbox"><span>⌕</span><input id="q" placeholder="যেমন: পাসপোর্ট করতে কী লাগে?"><button id="clear" aria-label="মুছুন">×</button></div><div id="results" class="results" aria-live="polite"></div></section>
 <section id="services"><div class="section-head"><div><span class="eyebrow">সেবা কেন্দ্র</span><h2>প্রয়োজনীয় বিভাগ</h2></div><span class="count">১২টি বিভাগ</span></div><div id="grid" class="grid"></div></section>
+
+<section id="districts" class="district-section">
+  <div class="section-head"><div><span class="eyebrow">সারা বাংলাদেশ</span><h2>নিজের জেলা বেছে নিন</h2></div><span class="count">৬৪টি জেলা</span></div>
+  <p class="district-intro">নিচের তালিকা থেকে সরাসরি আপনার জেলা নির্বাচন করুন। জেলা-নির্দিষ্ট তথ্য ধাপে ধাপে যুক্ত করা হবে; আপাতত সাধারণ প্রশ্নের উত্তর সার্চ করতে পারবেন।</p>
+  <div class="district-search"><input id="districtQ" type="search" placeholder="জেলার নাম লিখে খুঁজুন, যেমন: কক্সবাজার"><button id="districtClear" type="button">মুছুন</button></div>
+  <div id="districtList" class="district-list" aria-live="polite"></div>
+  <div id="districtInfo" class="district-info" aria-live="polite">তালিকা থেকে একটি জেলা নির্বাচন করুন।</div>
+</section>
+
 <section class="notice"><b>⚠ তথ্য যাচাই জরুরি</b><p>সরকারি নিয়ম, ফি ও সময় পরিবর্তিত হতে পারে। আবেদন বা টাকা জমা দেওয়ার আগে সংশ্লিষ্ট সরকারি ওয়েবসাইটে সর্বশেষ তথ্য মিলিয়ে নিন। কাউকে OTP, পাসওয়ার্ড বা ব্যক্তিগত নথি পাঠাবেন না।</p></section>
 <section id="about" class="about"><span class="eyebrow">আমাদের লক্ষ্য</span><h2>বাংলাদেশের মানুষের জন্য সহজ তথ্য</h2><p>Daily Point BD একটি স্বাধীন তথ্যসহায়ক উদ্যোগ। এটি কোনো সরকারি ওয়েবসাইট নয় এবং সরকারি আবেদন আপনার হয়ে জমা দেয় না। আমরা সহজ ভাষায় নির্দেশনা ও মূল উৎসের লিংক দেখাই।</p></section>
 </main>

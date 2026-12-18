@@ -1,12 +1,14 @@
-Daily Point BD V6 - Study knowledge bank update
+Daily Point BD V7 — 64 District Selector
 
-Adds 50 study FAQs to the existing information bank.
-Topics include study planning, exams, writing, language learning, official
-textbooks and results, academic integrity, online learning and safety.
+এই সংস্করণে V6-এর আগের প্রশ্ন-উত্তর ও সার্চ অপরিবর্তিত রেখে বাংলাদেশের ৬৪ জেলার সরাসরি তালিকা, জেলা খোঁজার ঘর এবং জেলা নির্বাচন যুক্ত করা হয়েছে।
 
-Upload all files from this folder to the ROOT of the GitHub Pages repository.
-Replace files with the same names and keep assets/icon.svg inside assets/.
+গুরুত্বপূর্ণ: এটি এখন জেলা নির্বাচন ব্যবস্থা। প্রতিটি জেলার আলাদা অফিস/সেবা/যোগাযোগের তথ্য এখনো যুক্ত করা হয়নি; সেগুলো যাচাই করে পরবর্তী ধাপে যোগ করতে হবে।
 
-This is a static FAQ search site, not generative AI or a government service.
-For current syllabus, books, exam rules and admissions, check official sources.
-Never share passwords, OTPs or sensitive personal information.
+GitHub আপলোড:
+1. ZIP Extract করুন।
+2. সব ফাইল ও assets ফোল্ডারসহ রিপোজিটরির মূল জায়গায় আপলোড করুন।
+3. assets/icon.svg ফাইলটি assets ফোল্ডারের ভেতরেই রাখুন।
+4. পুরোনো ফাইল Replace করুন এবং Commit changes দিন।
+5. ওয়েবসাইট খুলে ৬৪ জেলা অংশে কক্সবাজার, ঢাকা, সিলেট লিখে পরীক্ষা করুন।
+
+এটি কোনো সরকারি ওয়েবসাইট নয়। সরকারি তথ্য সংশ্লিষ্ট সরকারি উৎসে যাচাই করতে হবে।
