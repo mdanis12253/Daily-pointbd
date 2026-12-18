@@ -1,9 +1,12 @@
-Daily Point BD V5 - Fixed search + 12 category information bank
+Daily Point BD V6 - Study knowledge bank update
 
-Includes 36 starter FAQ entries across 12 categories.
-Upload ALL files and the assets folder to the ROOT of the GitHub Pages repository.
-Replace existing files with the same names, then commit changes.
+Adds 50 study FAQs to the existing information bank.
+Topics include study planning, exams, writing, language learning, official
+textbooks and results, academic integrity, online learning and safety.
 
-This is a static FAQ search website, not generative AI or a government service.
-Information can change. Verify current rules, fees and documents with official sources.
-Never enter or share NID, passport numbers, OTPs, passwords or sensitive documents.
+Upload all files from this folder to the ROOT of the GitHub Pages repository.
+Replace files with the same names and keep assets/icon.svg inside assets/.
+
+This is a static FAQ search site, not generative AI or a government service.
+For current syllabus, books, exam rules and admissions, check official sources.
+Never share passwords, OTPs or sensitive personal information.
