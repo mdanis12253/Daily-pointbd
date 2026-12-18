@@ -1,17 +1,13 @@
-Daily Point BD V3 - Static FAQ/PWA starter
+Daily Point BD V4 - 12-category information bank
 
-UPLOAD:
-1. Extract this ZIP.
-2. Upload the CONTENTS of this folder to the root of the GitHub repository.
-3. Keep assets/icon.svg inside the assets folder.
-4. Commit changes, wait for GitHub Pages deployment, then open the website in a private tab.
+12 categories, 36 starter FAQs:
+Passport, Birth Registration, Education & Certificates, Study, Agriculture,
+Jobs, Health, Business, Transport, Land & Property, Social Services, Digital Services.
 
-FEATURES:
-- Searchable, built-in FAQ dataset
-- Category buttons
-- Government source links
-- Responsive layout
-- Basic installable PWA and cache versioning
+Upload all files in this folder to the ROOT of the GitHub Pages repository.
+Keep assets/icon.svg inside assets/.
 
-IMPORTANT:
-This is NOT generative AI. It only matches a small built-in FAQ dataset. It does not store user-submitted questions or submit government applications. A real AI assistant needs a secure backend and an AI provider; never put API keys in public JavaScript.
+IMPORTANT: This is a static FAQ/search site, not generative AI and not a government service.
+Information can change. Check linked official sources before acting.
+Do not enter NID, passport numbers, OTPs, passwords or sensitive documents.
+No user question is transmitted or stored by this version.

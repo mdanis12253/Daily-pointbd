@@ -1,21 +1,19 @@
 <!doctype html>
 <html lang="bn">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#087443"><meta name="description" content="বাংলাদেশের নাগরিক সেবা, শিক্ষা ও কৃষি বিষয়ে সহজ তথ্য">
-<link rel="manifest" href="manifest.json"><link rel="icon" href="assets/icon.svg">
-<link rel="stylesheet" href="styles.css"><title>Daily Point BD</title>
-</head>
-<body>
-<header class="top"><div class="wrap nav"><a class="brand" href="./">Daily Point <b>BD</b></a><span class="tag">সহজ তথ্য, এক জায়গায়</span></div></header>
-<main class="wrap">
-<section class="hero"><p class="eyebrow">বাংলাদেশের দৈনন্দিন সহায়তা</p><h1>আপনার প্রয়োজনীয় তথ্য খুঁজুন</h1><p>পাসপোর্ট, জন্মনিবন্ধন, শিক্ষা, সার্টিফিকেট ও কৃষি বিষয়ে প্রশ্ন লিখুন।</p>
-<div class="search"><input id="question" type="search" placeholder="যেমন: নতুন পাসপোর্ট করতে কী লাগে?" aria-label="আপনার প্রশ্ন লিখুন"><button id="ask">উত্তর খুঁজুন</button></div>
-<p class="hint">প্রশ্নের সঙ্গে মিলে যাওয়া সংরক্ষিত তথ্য দেখানো হবে।</p></section>
-<section><h2>বিষয় নির্বাচন করুন</h2><div class="categories" id="categories"></div></section>
-<section class="results" aria-live="polite"><h2 id="resultTitle">জনপ্রিয় প্রশ্ন ও উত্তর</h2><div id="answers"></div></section>
-<section class="notice"><b>গুরুত্বপূর্ণ:</b> এটি তথ্যভিত্তিক সহায়ক ওয়েবসাইট, সরকারি ওয়েবসাইট নয়। নিয়ম, ফি ও কাগজপত্র পরিবর্তিত হতে পারে—আবেদনের আগে সরকারি সূত্র যাচাই করুন। এখানে NID, পাসপোর্ট নম্বর, OTP বা ব্যক্তিগত নথি লিখবেন না.</section>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#087443"><meta name="description" content="Daily Point BD — পাসপোর্ট, জন্মনিবন্ধন, শিক্ষা, কৃষি ও নাগরিক সেবার সহজ তথ্য।">
+<title>Daily Point BD</title><link rel="manifest" href="manifest.json"><link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="styles.css">
+</head><body>
+<header><a class="brand" href="#"><b class="logo">DP</b><span><strong>Daily Point BD</strong><small>প্রতিদিনের প্রয়োজন, এক জায়গায়</small></span></a><div class="head-actions"><button id="lang" class="soft">EN</button><button id="menu" class="soft" aria-label="মেনু">☰</button></div></header>
+<nav id="nav"><a href="#services">সেবাসমূহ</a><a href="#ask">প্রশ্ন খুঁজুন</a><a href="#about">আমাদের সম্পর্কে</a></nav>
+<main>
+<section class="hero"><div><span class="eyebrow">বাংলাদেশের মানুষের জন্য</span><h1>প্রয়োজনীয় তথ্য ও সেবা <em>এক জায়গায়</em></h1><p>পাসপোর্ট, জন্মনিবন্ধন, সার্টিফিকেট, পড়াশোনা ও কৃষি বিষয়ে সহজ নির্দেশনা খুঁজুন।</p><a class="cta" href="#services">সেবা দেখুন ↓</a><p class="tiny">বাংলা • মোবাইল-প্রথম • নির্ভরযোগ্য উৎসভিত্তিক</p></div><div class="hero-art"><div class="hero-mark">বাংলাদেশ<small>সহজ তথ্য, সচেতন সিদ্ধান্ত</small></div></div></section>
+<section id="ask" class="ask-section"><span class="eyebrow">দ্রুত প্রশ্ন খুঁজুন</span><h2>আপনার কী জানতে হবে?</h2><p>প্রশ্ন বা বিষয় লিখুন—আমাদের সংরক্ষিত নির্দেশনা থেকে মিল খুঁজে দেখাবে।</p><div class="searchbox"><span>⌕</span><input id="q" placeholder="যেমন: পাসপোর্ট করতে কী লাগে?"><button id="clear" aria-label="মুছুন">×</button></div><div id="results" class="results" aria-live="polite"></div></section>
+<section id="services"><div class="section-head"><div><span class="eyebrow">সেবা কেন্দ্র</span><h2>প্রয়োজনীয় বিভাগ</h2></div><span class="count">১২টি বিভাগ</span></div><div id="grid" class="grid"></div></section>
+<section class="notice"><b>⚠ তথ্য যাচাই জরুরি</b><p>সরকারি নিয়ম, ফি ও সময় পরিবর্তিত হতে পারে। আবেদন বা টাকা জমা দেওয়ার আগে সংশ্লিষ্ট সরকারি ওয়েবসাইটে সর্বশেষ তথ্য মিলিয়ে নিন। কাউকে OTP, পাসওয়ার্ড বা ব্যক্তিগত নথি পাঠাবেন না।</p></section>
+<section id="about" class="about"><span class="eyebrow">আমাদের লক্ষ্য</span><h2>বাংলাদেশের মানুষের জন্য সহজ তথ্য</h2><p>Daily Point BD একটি স্বাধীন তথ্যসহায়ক উদ্যোগ। এটি কোনো সরকারি ওয়েবসাইট নয় এবং সরকারি আবেদন আপনার হয়ে জমা দেয় না। আমরা সহজ ভাষায় নির্দেশনা ও মূল উৎসের লিংক দেখাই।</p></section>
 </main>
-<footer><div class="wrap">© <span id="year"></span> Daily Point BD · <a href="privacy.html">গোপনীয়তা</a></div></footer>
-<script src="app.js" defer></script>
-</body></html>
+<footer><b class="logo">DP</b><strong>Daily Point BD</strong><p>তথ্য জানুন, সরকারি উৎসে যাচাই করুন।</p><a href="privacy.html">গোপনীয়তা নীতি</a><small>© <span id="year"></span> Daily Point BD</small></footer>
+<dialog id="detail"><button id="close" class="close" aria-label="বন্ধ">×</button><div id="detailBody"></div></dialog>
+<script src="app.js"></script></body></html>
