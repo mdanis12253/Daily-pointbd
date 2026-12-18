@@ -1,24 +1,17 @@
-Daily Point BD V2
-Upload the CONTENTS of this folder to the root of your GitHub repository.
-Files: index.html, styles.css, app.js, manifest.json, sw.js, privacy.html, assets/icon.svg
+Daily Point BD V3 - Static FAQ/PWA starter
 
-Features:
-- 12 category cards
-- Search through built-in FAQ content (local browser search; not AI)
-- Detailed guides for passport, birth registration, education certificates, study and agriculture
-- Official source links
-- Mobile responsive layout and PWA manifest/service worker
+UPLOAD:
+1. Extract this ZIP.
+2. Upload the CONTENTS of this folder to the root of the GitHub repository.
+3. Keep assets/icon.svg inside the assets folder.
+4. Commit changes, wait for GitHub Pages deployment, then open the website in a private tab.
 
-Important:
-- This version does not submit applications, collect questions, store accounts, or use AI.
-- It has no backend/database. Search matches the included local FAQ content.
-- Government fees/rules can change. Verify with official links.
-- GitHub Pages is suitable for a static information site; do not collect sensitive personal data.
+FEATURES:
+- Searchable, built-in FAQ dataset
+- Category buttons
+- Government source links
+- Responsive layout
+- Basic installable PWA and cache versioning
 
-
-V3 UPDATE:
-- Improved Bengali keyword search and common synonym matching.
-- Search results are ranked by relevance.
-- Service worker cache version updated to V3 to reduce old-version caching.
-- This is still a static FAQ website, not a connected generative AI service.
-- Never enter NID, passport number, OTP, password or sensitive documents.
+IMPORTANT:
+This is NOT generative AI. It only matches a small built-in FAQ dataset. It does not store user-submitted questions or submit government applications. A real AI assistant needs a secure backend and an AI provider; never put API keys in public JavaScript.

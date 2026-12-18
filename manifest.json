@@ -3,13 +3,15 @@
   "short_name": "Daily Point",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#ffffff",
+  "background_color": "#f6faf7",
   "theme_color": "#087443",
+  "lang": "bn",
   "icons": [
     {
       "src": "assets/icon.svg",
       "sizes": "any",
-      "type": "image/svg+xml"
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
     }
   ]
 }
