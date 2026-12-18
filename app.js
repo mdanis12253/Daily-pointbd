@@ -1,22 +1,112 @@
-const C=[
-["education","📚","শিক্ষা","Education","পড়াশোনা ও শেখা","Study and learning","শিক্ষার্থী ও অভিভাবকদের জন্য পড়াশোনা, পরীক্ষার প্রস্তুতি, বৃত্তি ও শেখার উপকরণ।","Study support, exam preparation, scholarships and learning resources.",["পরীক্ষার প্রস্তুতি ও পড়ার কৌশল","বৃত্তি ও শিক্ষাপ্রতিষ্ঠানের তথ্য","ইংরেজি ও ডিজিটাল দক্ষতা"],["Exam preparation and study tips","Scholarships and institution information","English and digital skills"]],
-["jobs","💼","চাকরি ও ক্যারিয়ার","Jobs & Career","চাকরি ও দক্ষতা","Jobs and skills","চাকরির বিজ্ঞপ্তি বোঝা, আবেদন প্রস্তুতি ও ক্যারিয়ার দক্ষতা গড়ার সহায়তা।","Understand job notices, prepare applications and build career skills.",["চাকরির বিজ্ঞপ্তি যাচাই","সিভি ও ইন্টারভিউ প্রস্তুতি","দক্ষতা উন্নয়ন"],["Verify job circulars","CV and interview preparation","Skill development"]],
-["agriculture","🌾","কৃষি","Agriculture","কৃষকের তথ্য","For farmers","ফসল, কৃষি পরামর্শ ও সরকারি কৃষি সহায়তা সম্পর্কে তথ্য।","Information about crops, farming guidance and public agricultural support.",["ফসলভিত্তিক সাধারণ পরামর্শ","কৃষি অফিস ও সহায়তা","মৌসুমি কৃষি ক্যালেন্ডার"],["General crop guidance","Agriculture offices and support","Seasonal farming calendar"]],
-["health","🩺","স্বাস্থ্য","Health","স্বাস্থ্য সচেতনতা","Health awareness","সাধারণ স্বাস্থ্য সচেতনতা ও নির্ভরযোগ্য চিকিৎসা-সেবা খোঁজার পথ।","Health awareness and ways to find reliable care.",["স্বাস্থ্য সচেতনতার লেখা","চিকিৎসা-সেবা খোঁজার নির্দেশনা","বিশেষজ্ঞের পরামর্শ নেওয়া"],["Health-awareness articles","Finding medical care","Seeking professional advice"],"ব্যক্তিগত বা জরুরি স্বাস্থ্য সিদ্ধান্তে চিকিৎসকের পরামর্শ নিন।"],
-["citizen","🪪","নাগরিক সেবা","Citizen Services","সরকারি সেবা সহজভাবে","Public services explained","জন্মনিবন্ধন, পাসপোর্ট, জাতীয় পরিচয়পত্র ও সরকারি সেবা সম্পর্কে ধাপে ধাপে তথ্য।","Step-by-step information about birth registration, passports, national ID and public services.",["জন্মনিবন্ধন ও সংশোধন","পাসপোর্ট আবেদন প্রস্তুতি","সরকারি ভাতা ও সেবা"],["Birth registration and correction","Passport application preparation","Public allowances and services"],"নিয়ম ও ফি বদলাতে পারে—আবেদনের আগে সরকারি ওয়েবসাইটে যাচাই করুন।"],
-["business","🏪","ব্যবসা","Business","উদ্যোক্তা ও ক্ষুদ্র ব্যবসা","Small business","ক্ষুদ্র ব্যবসা, অনলাইন বিক্রি, হিসাব ও গ্রাহকসেবা সম্পর্কে প্রাথমিক সহায়তা।","Starter guidance on small business, online selling, bookkeeping and customer service.",["ব্যবসার পরিকল্পনা ও খরচ","অনলাইন পেজ ও পণ্য উপস্থাপন","গ্রাহকের আস্থা তৈরি"],["Business planning and costs","Online pages and product display","Building customer trust"]],
-["transport","🚌","যাতায়াত","Transport","ভ্রমণ ও পরিবহন তথ্য","Travel information","বাস, ট্রেন ও নৌযাত্রার পরিকল্পনা এবং টিকিটের তথ্য খুঁজতে সহায়তা।","Help planning bus, train and water journeys and finding ticket information.",["টিকিটের অফিসিয়াল মাধ্যম","যাত্রার আগে প্রস্তুতি","নিরাপদ ভ্রমণ"],["Official ticketing channels","Before-you-travel checklist","Safe travel tips"]],
-["weather","⛅","আবহাওয়া","Weather","আবহাওয়া ও সতর্কতা","Weather and alerts","পূর্বাভাস বোঝা, সতর্কবার্তা অনুসরণ ও দুর্যোগ প্রস্তুতির তথ্য।","Understanding forecasts, following alerts and disaster preparedness.",["পূর্বাভাস কোথায় দেখবেন","ঘূর্ণিঝড় ও বন্যা প্রস্তুতি","সরকারি সতর্কবার্তা"],["Where to check forecasts","Cyclone and flood preparedness","Official alerts"],"এ সংস্করণে লাইভ আবহাওয়া নেই। সর্বশেষ তথ্য সরকারি আবহাওয়া অধিদপ্তর থেকে নিন।"],
-["finance","🧮","হিসাব ও অর্থ","Finance & Calculators","দৈনন্দিন হিসাব","Everyday calculations","শতকরা, জমির মাপ, বাজেট ও দৈনন্দিন হিসাব সহজে বোঝার উপকরণ।","Tools and explainers for percentages, land measures and budgeting.",["শতকরা ও সাধারণ হিসাব","জমির মাপ বোঝা","ব্যক্তিগত বাজেট"],["Percentages and basic calculations","Land measurements","Personal budgeting"]],
-["language","🔤","ভাষা শিক্ষা","Language Learning","বাংলা ও ইংরেজি","Bangla and English","শব্দার্থ, বাক্য, ব্যাকরণ ও দৈনন্দিন কথোপকথনের অনুশীলন।","Vocabulary, sentences, grammar and everyday conversation practice.",["প্রতিদিনের ইংরেজি শব্দ","সহজ ব্যাকরণ","কথোপকথনের বাক্য"],["Daily English vocabulary","Simple grammar","Conversation phrases"]],
-["community","🤝","কমিউনিটি সহায়তা","Community Help","এলাকাভিত্তিক সহযোগিতা","Local community support","এলাকার প্রয়োজনীয় সেবা ও কমিউনিটি তথ্য দায়িত্বশীলভাবে খুঁজে পাওয়ার ধারণা।","A responsible way to discover local services and community information.",["স্থানীয় সেবা খোঁজা","হারানো-পাওয়া তথ্যের নিরাপদ নিয়ম","তথ্য যাচাই ও গোপনীয়তা"],["Finding local services","Safe lost-and-found practices","Verification and privacy"],"এখনো কোনো লাইভ ডিরেক্টরি নেই। ব্যক্তিগত তথ্য প্রকাশ করবেন না।"],
-["assistant","💡","স্মার্ট সহকারী","Smart Assistant","প্রশ্নের সহজ ব্যাখ্যা","Simple answers","দৈনন্দিন প্রশ্নকে ছোট ধাপে ভাগ করে বুঝতে ও সঠিক উৎস খুঁজতে সহায়তা।","Break everyday questions into steps and identify trustworthy sources.",["ধাপে ধাপে শুরু করার নির্দেশনা","কাগজপত্রের চেকলিস্ট","উৎস যাচাইয়ের কৌশল"],["Step-by-step guidance","Document checklists","Source verification"],"এটি নমুনা বিভাগ; AI চ্যাট বা ব্যক্তিগত অ্যাকাউন্ট এখনো যুক্ত নয়।"]
+const DATA=[
+{id:"passport",icon:"🛂",title:"পাসপোর্ট",desc:"ই-পাসপোর্ট আবেদন প্রস্তুতি, কাগজপত্র ও ফি যাচাই",tags:"passport পাসপোর্ট ই-পাসপোর্ট",links:[["ই-পাসপোর্ট আবেদন","https://www.epassport.gov.bd/"],["সরকারি নির্দেশনা","https://www.epassport.gov.bd/instructions/instructions"],["সরকারি ফি","https://www.epassport.gov.bd/instructions/passport-fees"]],items:[
+["শুরু কোথা থেকে করব?","শুধু সরকারি ই-পাসপোর্ট পোর্টালে অনলাইনে আবেদন শুরু করুন। নিজের NID বা প্রযোজ্য অনলাইন জন্মনিবন্ধনের তথ্য অনুযায়ী নাম, জন্মতারিখ ও অন্যান্য তথ্য লিখুন। আবেদন জমা দেওয়ার আগে সব তথ্য ভালোভাবে মিলিয়ে নিন।"],
+["কী কী কাগজ সঙ্গে নিতে হয়?","সরকারি নির্দেশনা অনুযায়ী আবেদন সারাংশ/প্রিন্ট কপি ও অ্যাপয়েন্টমেন্ট থাকলে তার কপি, পরিচয়পত্রের মূল কপি, অফলাইন পেমেন্ট করলে পেমেন্ট স্লিপ এবং আগের পাসপোর্ট থাকলে সেটি প্রয়োজন হতে পারে। পরিস্থিতি অনুযায়ী অতিরিক্ত কাগজ লাগতে পারে।"],
+["NID না থাকলে কী হবে?","বয়স অনুযায়ী পরিচয়পত্রের নিয়ম আলাদা। ১৮ বছরের কম হলে অনলাইন জন্মনিবন্ধন (ইংরেজি সংস্করণ) লাগে; ১৮–২০ বছরে NID অথবা অনলাইন জন্মনিবন্ধন; ২০ বছরের বেশি হলে NID আবশ্যক—আবেদনের আগে সরকারি নির্দেশনায় বর্তমান নিয়ম মিলিয়ে নিন।"],
+["ফি কত?","পাসপোর্টের পৃষ্ঠা, মেয়াদ ও ডেলিভারির ধরন অনুযায়ী ফি আলাদা। ফি পরিবর্তিত হতে পারে, তাই কোনো পুরোনো তালিকা ধরে টাকা দেবেন না; সরকারি ফি পেজে সর্বশেষ অঙ্ক দেখুন।"],
+["দালাল লাগবে কি?","না। আবেদন নিজে সরকারি পোর্টালে করা যায়। তথ্য সংশোধন বা সমস্যা সমাধানের নামে কাউকে টাকা দেবেন না; কেবল সরকারি নির্ধারিত পেমেন্ট মাধ্যম ব্যবহার করুন।"]
+]},
+{id:"birth",icon:"📄",title:"জন্মনিবন্ধন",desc:"নতুন নিবন্ধন, তথ্য সংশোধন, যাচাই ও পুনর্মুদ্রণ",tags:"birth জন্মনিবন্ধন জন্ম নিবন্ধন সংশোধন",links:[["জন্ম ও মৃত্যু নিবন্ধন পোর্টাল","https://bdris.gov.bd/"],["জন্মনিবন্ধন যাচাই","https://everify.bdris.gov.bd/"]],items:[
+["নতুন জন্মনিবন্ধন কোথায় করব?","সরকারি BDRIS পোর্টালে জন্মনিবন্ধন আবেদন শুরু করুন। আবেদনকারীর বয়স ও পরিস্থিতি অনুযায়ী প্রয়োজনীয় তথ্য/কাগজপত্র আলাদা হতে পারে। আবেদন শেষে নির্দেশিত নিবন্ধক কার্যালয়ে যোগাযোগ করুন।"],
+["জন্মনিবন্ধনের তথ্য ভুল হলে?","BDRIS পোর্টালে জন্মনিবন্ধন তথ্য সংশোধন আবেদন সেবা ব্যবহার করুন। যে তথ্য সংশোধন করতে চান তার পক্ষে প্রমাণপত্র প্রস্তুত রাখুন। অনুমোদন ও ফি সম্পর্কে সংশ্লিষ্ট নিবন্ধক কার্যালয়ের নির্দেশনা অনুসরণ করুন।"],
+["জন্মনিবন্ধন অনলাইনে যাচাই করব কীভাবে?","সরকারি যাচাই পোর্টালে ১৭ অঙ্কের জন্মনিবন্ধন নম্বর ও জন্মতারিখ দিয়ে যাচাই করুন। নিজের বা অন্যের ব্যক্তিগত তথ্য অযথা প্রকাশ করবেন না।"],
+["সনদ হারালে কী করব?","BDRIS পোর্টালে পুনঃমুদ্রণ/সনদ সংক্রান্ত সেবা দেখুন অথবা যে নিবন্ধক কার্যালয়ে নিবন্ধন হয়েছে সেখানে যোগাযোগ করুন। আবেদন নম্বর ও পরিচয়-সংক্রান্ত প্রমাণ লাগতে পারে।"],
+["আবেদন জমা দেওয়ার আগে কী দেখব?","নাম বাংলা ও ইংরেজি, জন্মতারিখ, বাবা-মায়ের নাম এবং ঠিকানা মূল প্রমাণপত্রের সঙ্গে মিলিয়ে নিন। ভুল তথ্য দিয়ে আবেদন করবেন না।"]
+]},
+{id:"certificate",icon:"🎓",title:"সার্টিফিকেট ও শিক্ষা বোর্ড",desc:"নাম/জন্মতারিখ সংশোধন, ডুপ্লিকেট কপি ও বোর্ড সেবা",tags:"certificate সার্টিফিকেট শিক্ষা বোর্ড নাম সংশোধন জন্মতারিখ",links:[["চট্টগ্রাম শিক্ষা বোর্ড","https://web.bise-ctg.gov.bd/"],["শিক্ষা মন্ত্রণালয়","https://moedu.gov.bd/"],["মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর","https://dshe.gov.bd/"]],items:[
+["সার্টিফিকেটে নাম ভুল হলে কী করব?","আপনার SSC/HSC যে শিক্ষা বোর্ডের অধীনে, সেই বোর্ডের সরকারি ওয়েবসাইটে নাম/জন্মতারিখ সংশোধনের নিয়ম ও আবেদন ফরম দেখুন। বোর্ডভেদে পদ্ধতি, কাগজপত্র ও ফি আলাদা হতে পারে।"],
+["ডুপ্লিকেট সার্টিফিকেট কীভাবে পাব?","সংশ্লিষ্ট শিক্ষা বোর্ডের সরকারি সাইটে সনদ/নম্বরপত্র/রেজিস্ট্রেশন কার্ডের ডুপ্লিকেট বা পুনঃইস্যু সেবা খুঁজুন। প্রয়োজনীয় আবেদন, পরিচয় ও পরীক্ষার তথ্য বোর্ডের নির্দেশনা অনুযায়ী দিন।"],
+["কোন বোর্ডে যোগাযোগ করব?","যে বোর্ডের অধীনে পরীক্ষা দিয়েছেন, সেই বোর্ডে আবেদন করবেন। অন্য বোর্ডের নিয়ম নিজের ক্ষেত্রে ধরে নেবেন না।"],
+["দালালকে টাকা দেব?","না। বোর্ডের সরকারি ফি ও অনুমোদিত পেমেন্ট পদ্ধতি ছাড়া কাউকে টাকা দেবেন না। বোর্ডের নোটিশ ও ফরম নিজে যাচাই করুন।"],
+["কী কী তথ্য আগে প্রস্তুত রাখব?","পরীক্ষার নাম, সাল, রোল, রেজিস্ট্রেশন নম্বর এবং ভুল/সঠিক তথ্যের প্রমাণপত্র প্রস্তুত রাখুন। এগুলো এখানে বা অপরিচিত কারও কাছে প্রকাশ করবেন না।"]
+]},
+{id:"study",icon:"📚",title:"পড়াশোনা ও পরীক্ষার প্রস্তুতি",desc:"রুটিন, বিষয়ভিত্তিক পড়া, পরীক্ষার প্রস্তুতি ও শেখার কৌশল",tags:"study পড়াশোনা শিক্ষা পরীক্ষা hsc ssc ইংরেজি",links:[["জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড","https://nctb.gov.bd/"],["মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর","https://dshe.gov.bd/"],["শিক্ষা মন্ত্রণালয়","https://moedu.gov.bd/"]],items:[
+["পড়ার রুটিন কীভাবে বানাব?","প্রতিদিনের সময়কে ছোট ভাগে ভাগ করুন। কঠিন বিষয় আগে রাখুন, ২৫–৪০ মিনিট মনোযোগ দিয়ে পড়ার পর ছোট বিরতি নিন। প্রতিদিন আগের পড়া ১০–১৫ মিনিট ঝালাই করুন।"],
+["পরীক্ষার আগে কীভাবে প্রস্তুতি নেব?","সিলেবাস ও বোর্ডের নির্দেশনা দেখুন। অধ্যায়ভিত্তিক গুরুত্বপূর্ণ ধারণা বুঝুন, পাঠ্যবইয়ের অনুশীলনী করুন এবং সময় ধরে নিজে লিখে অনুশীলন করুন। শুধু সাজেশন বা অনুমানের ওপর নির্ভর করবেন না।"],
+["বই ও সিলেবাস কোথায় পাব?","জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ডের সরকারি ওয়েবসাইট এবং শিক্ষা বোর্ডের নোটিশ দেখুন। শিক্ষাবর্ষ অনুযায়ী বই/সিলেবাস বদলাতে পারে।"],
+["ইংরেজি শেখা শুরু করব কীভাবে?","প্রতিদিন অল্প কিছু শব্দ, সহজ বাক্য, উচ্চারণ ও ছোট কথোপকথন অনুশীলন করুন। নিজের বাক্য লিখে ভুল সংশোধন করুন। ধারাবাহিকতা বেশি গুরুত্বপূর্ণ।"]
+]},
+{id:"agri",icon:"🌾",title:"কৃষি সহায়তা",desc:"ফসলের সমস্যা, কৃষি পরামর্শ, মৌসুমি কাজ ও সরকারি সহায়তা",tags:"agriculture কৃষি ফসল সার পোকা রোগ কৃষক",links:[["কৃষি সম্প্রসারণ অধিদপ্তর","https://dae.gov.bd/"],["কৃষি তথ্য সার্ভিস","https://ais.gov.bd/"],["কৃষি কল সেন্টার ১৬১২৩","https://ais.gov.bd/"]],items:[
+["ফসলে রোগ বা পোকা হলে কী করব?","ফসলের নাম, বয়স, আক্রান্ত অংশ, এলাকার আবহাওয়া এবং লক্ষণের ছবি/বর্ণনা নিয়ে স্থানীয় উপসহকারী কৃষি কর্মকর্তা বা উপজেলা কৃষি অফিসে পরামর্শ নিন। নিশ্চিত না হয়ে কীটনাশক বা রাসায়নিক ব্যবহার করবেন না।"],
+["কৃষি বিশেষজ্ঞের পরামর্শ কোথায় পাব?","কৃষি কল সেন্টার ১৬১২৩-এ ফোন করে কৃষি সমস্যা জানাতে পারেন। কৃষি তথ্য সার্ভিসের প্রকাশিত নাগরিক সনদে কর্মদিবসে সকাল ৯টা–বিকেল ৫টার সময় উল্লেখ আছে; কলচার্জ প্রযোজ্য হতে পারে। সর্বশেষ সময় ও খরচ যাচাই করুন।"],
+["কোন সার বা কীটনাশক ব্যবহার করব?","ফসল ও সমস্যার নির্দিষ্ট তথ্য ছাড়া সার/কীটনাশকের মাত্রা বলা নিরাপদ নয়। মাটির অবস্থা ও স্থানীয় কৃষি কর্মকর্তার পরামর্শ অনুযায়ী অনুমোদিত পণ্য লেবেলের নির্দেশনা মেনে চলুন।"],
+["কৃষি অফিস কোথায় পাব?","নিজ উপজেলার কৃষি সম্প্রসারণ অধিদপ্তর/উপজেলা কৃষি অফিসে যোগাযোগ করুন। সরকারি DAE ওয়েবসাইটে দপ্তর ও সেবার তথ্য খুঁজুন।"],
+["কৃষি সহায়তা কি বিনামূল্যে?","কিছু সরকারি পরামর্শ বিনামূল্যে হতে পারে, তবে ফোনকল বা নির্দিষ্ট সেবায় চার্জ থাকতে পারে। সংশ্লিষ্ট সরকারি দপ্তরের বর্তমান নাগরিক সনদ দেখুন।"]
+]},
+{id:"jobs",icon:"💼",title:"চাকরি ও ক্যারিয়ার",desc:"চাকরির বিজ্ঞপ্তি যাচাই, আবেদন ও দক্ষতা",tags:"jobs চাকরি career",links:[["বাংলাদেশ সরকারি কর্ম কমিশন","https://bpsc.gov.bd/"],["বাংলাদেশ জাতীয় তথ্য বাতায়ন","https://bangladesh.gov.bd/"]],items:[["চাকরির বিজ্ঞপ্তি কীভাবে যাচাই করব?","নিয়োগদাতা প্রতিষ্ঠানের নিজস্ব সরকারি ওয়েবসাইটে বিজ্ঞপ্তি মিলিয়ে দেখুন। আবেদন ফি ব্যক্তিগত নম্বরে পাঠাবেন না।"],["CV কীভাবে তৈরি করব?","শিক্ষা, দক্ষতা, প্রশিক্ষণ ও যোগাযোগের তথ্য সংক্ষিপ্ত ও সত্যভাবে লিখুন। অপ্রয়োজনীয় ব্যক্তিগত তথ্য দেবেন না।"]]},
+{id:"health",icon:"🩺",title:"স্বাস্থ্য তথ্য",desc:"স্বাস্থ্য সচেতনতা ও সেবা খোঁজার নির্দেশনা",tags:"health স্বাস্থ্য",links:[["স্বাস্থ্য অধিদপ্তর","https://dghs.gov.bd/"]],items:[["স্বাস্থ্য সমস্যা হলে কী করব?","লক্ষণ গুরুতর হলে দ্রুত অভিভাবককে জানান এবং নিকটস্থ স্বাস্থ্যকেন্দ্র/চিকিৎসকের সাহায্য নিন। এই সাইট রোগ নির্ণয় বা চিকিৎসার বিকল্প নয়।"]]},
+{id:"business",icon:"🏪",title:"ব্যবসা",desc:"ক্ষুদ্র উদ্যোগ ও গ্রাহকসেবা",tags:"business ব্যবসা",links:[["বাণিজ্য মন্ত্রণালয়","https://mincom.gov.bd/"]],items:[["ব্যবসা শুরু করার আগে কী করব?","পণ্য, ক্রেতা, খরচ, সরবরাহ ও স্থানীয় নিয়ম যাচাই করে ছোট পরিকল্পনা তৈরি করুন।"]]},
+{id:"transport",icon:"🚌",title:"যাতায়াত",desc:"টিকিট ও ভ্রমণ প্রস্তুতি",tags:"transport ট্রেন বাস যাতায়াত",links:[["বাংলাদেশ রেলওয়ে","https://railway.gov.bd/"]],items:[["টিকিট কোথায় পাব?","পরিবহনের অফিসিয়াল টিকিটিং মাধ্যম ব্যবহার করুন এবং যাত্রার আগে সময়সূচি যাচাই করুন।"]]},
+{id:"weather",icon:"⛅",title:"আবহাওয়া ও দুর্যোগ",desc:"পূর্বাভাস ও প্রস্তুতি",tags:"weather আবহাওয়া cyclone বন্যা",links:[["বাংলাদেশ আবহাওয়া অধিদপ্তর","https://bmd.gov.bd/"],["দুর্যোগ ব্যবস্থাপনা অধিদপ্তর","https://ddm.gov.bd/"]],items:[["সর্বশেষ পূর্বাভাস কোথায় পাব?","বাংলাদেশ আবহাওয়া অধিদপ্তরের সরকারি ওয়েবসাইট ও স্থানীয় প্রশাসনের সতর্কবার্তা দেখুন।"]]},
+{id:"finance",icon:"🧮",title:"হিসাব ও অর্থ",desc:"দৈনন্দিন হিসাব ও বাজেট",tags:"finance হিসাব জমি মাপ",links:[["বাংলাদেশ ব্যাংক","https://www.bb.org.bd/"]],items:[["ব্যক্তিগত বাজেট কীভাবে করব?","আয়, প্রয়োজনীয় ব্যয় ও সঞ্চয়ের হিসাব লিখে রাখুন। ঋণ বা বিনিয়োগের সিদ্ধান্তে অভিভাবক/যোগ্য পরামর্শকের সাহায্য নিন।"]]},
+{id:"language",icon:"🔤",title:"ভাষা শিক্ষা",desc:"বাংলা ও ইংরেজি শেখা",tags:"language ইংরেজি english",links:[["মুক্তপাঠ","https://muktopaath.gov.bd/"]],items:[["ইংরেজি অনুশীলন কীভাবে করব?","প্রতিদিন শব্দ, ছোট বাক্য, শোনা ও বলা অনুশীলন করুন।"]]},
+{id:"community",icon:"🤝",title:"কমিউনিটি সহায়তা",desc:"স্থানীয় সেবা ও তথ্য",tags:"community কমিউনিটি",links:[["জাতীয় তথ্য বাতায়ন","https://bangladesh.gov.bd/"]],items:[["স্থানীয় সেবা কোথায় খুঁজব?","নিজ জেলা ও উপজেলার সরকারি ওয়েবসাইট এবং জাতীয় তথ্য বাতায়ন দেখুন।"]]}
 ];
-const P=[["citizen","🛂","পাসপোর্ট প্রস্তুতি","Passport preparation","আবেদনের আগে কী জানবেন","What to know before applying"],["jobs","📝","চাকরির বিজ্ঞপ্তি যাচাই","Verify a job circular","প্রতারণা এড়ানোর নিয়ম","Avoid common scams"],["education","🎓","পরীক্ষার প্রস্তুতি","Exam preparation","পড়ার পরিকল্পনা সাজান","Build a study plan"],["finance","📐","জমির মাপ","Land measurements","স্থানীয় একক বুঝুন","Understand local units"],["language","🗣️","দৈনন্দিন ইংরেজি","Everyday English","সহজ বাক্য অনুশীলন","Practice simple phrases"],["agriculture","🌱","কৃষি সহায়তা","Agriculture support","বিশ্বস্ত পরামর্শের উৎস","Trusted guidance"]];
-const T={bn:{tag:"প্রতিদিনের প্রয়োজন, এক জায়গায়",nav1:"বিভাগসমূহ",nav2:"জনপ্রিয় সেবা",nav3:"আমাদের সম্পর্কে",made:"বাংলাদেশের জন্য তৈরি",hero:"আপনার প্রতিদিনের <em>সমাধান</em> এক জায়গায়",intro:"শিক্ষা, চাকরি, কৃষি, নাগরিক সেবা—প্রয়োজনীয় তথ্য খুঁজুন সহজে, নিজের ভাষায়।",explore:"বিভাগগুলো দেখুন →",quick:"দ্রুত খুঁজুন",need:"আপনার কী প্রয়োজন?",placeholder:"যেমন: পাসপোর্ট, চাকরি, ইংরেজি...",one:"এক প্ল্যাটফর্মে",all:"১২টি প্রয়োজনীয় বিভাগ",start:"এখান থেকে শুরু",pop:"জনপ্রিয় সেবা",trust:"সঠিক তথ্য, সচেতন সিদ্ধান্ত",trustp:"গুরুত্বপূর্ণ তথ্য ব্যবহারের আগে সরকারি বা নির্ভরযোগ্য উৎসে যাচাই করুন।",mission:"আমাদের লক্ষ্য",about:"তথ্য সবার জন্য সহজ হোক",aboutp:"Daily Point BD একটি তথ্যভিত্তিক উদ্যোগ। বাংলাদেশের মানুষের দৈনন্দিন প্রয়োজনীয় বিষয়গুলো সহজভাবে এক জায়গায় তুলে ধরাই আমাদের লক্ষ্য।",foot:"বাংলাদেশের প্রতিদিনের প্রয়োজনীয় তথ্যের ঠিকানা।",disclaimer:"এটি প্রাথমিক সংস্করণ। নমুনা তথ্য; সরকারি বা জরুরি সিদ্ধান্তের আগে মূল উৎসে যাচাই করুন।",what:"এই বিভাগে যা পাবেন",future:"পরবর্তী সংস্করণে বিস্তারিত তথ্য ও যাচাইকৃত উৎস যুক্ত হবে।",source:"তথ্য যাচাই: সংশ্লিষ্ট সরকারি/বিশ্বস্ত উৎস দেখুন।",none:"কোনো বিভাগ পাওয়া যায়নি। অন্য শব্দ দিয়ে খুঁজুন।"},en:{tag:"Everyday needs, all in one place",nav1:"Categories",nav2:"Popular services",nav3:"About us",made:"Made for Bangladesh",hero:"Your everyday <em>solutions</em> in one place",intro:"Find useful information on education, jobs, agriculture and public services—in a simple way.",explore:"Explore categories →",quick:"Quick search",need:"What do you need?",placeholder:"Try: passport, jobs, English...",one:"One platform",all:"12 essential categories",start:"Start here",pop:"Popular services",trust:"Reliable information, informed decisions",trustp:"Verify important information with the relevant official or trusted source before acting.",mission:"Our mission",about:"Make information easier for everyone",aboutp:"Daily Point BD is an information-focused initiative. Our goal is to make everyday information easier to find for people across Bangladesh.",foot:"Everyday useful information for Bangladesh.",disclaimer:"This is an initial version. Sample information; verify original sources before public-service or urgent decisions.",what:"What you can find here",future:"Detailed information and verified sources will be added in a future version.",source:"Verification: check the relevant official or trusted source.",none:"No category found. Try another search term."}};
-let lang="bn";const $=s=>document.querySelector(s),tr=k=>T[lang][k]||k;
-function draw(q=""){let found=C.filter(c=>c.slice(2,8).join(" ").toLowerCase().includes(q.toLowerCase()));$("#grid").innerHTML=found.length?found.map(c=>`<button class="card" data-id="${c[0]}"><span class="ico">${c[1]}</span><strong>${lang==="bn"?c[2]:c[3]}</strong><small>${lang==="bn"?c[4]:c[5]}</small></button>`).join(""):`<div class="empty">${tr("none")}</div>`;$("#status").textContent=q?found.length+" "+(lang==="bn"?"টি বিভাগ পাওয়া গেছে":"categories found"):"";$("#grid").querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>show(b.dataset.id))}
-function drawPopular(){$("#popularGrid").innerHTML=P.map(p=>`<button class="popcard" data-id="${p[0]}"><span class="ico">${p[1]}</span><span><strong>${lang==="bn"?p[2]:p[3]}</strong><small>${lang==="bn"?p[4]:p[5]}</small></span></button>`).join("");$("#popularGrid").querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>show(b.dataset.id))}
-function show(id){let c=C.find(x=>x[0]===id);$("#detailBody").innerHTML=`<div class="ico">${c[1]}</div><h3>${lang==="bn"?c[2]:c[3]}</h3><p>${lang==="bn"?c[6]:c[7]}</p><b>${tr("what")}</b><ul>${(lang==="bn"?c[8]:c[9]).map(x=>"<li>"+x+"</li>").join("")}</ul>${c[10]?`<p>${c[10]}</p>`:""}<p>${tr("future")}<br>${tr("source")}</p>`;$("#detail").showModal()}
-function apply(){document.documentElement.lang=lang;document.querySelectorAll("[data-t]").forEach(e=>e.innerHTML=tr(e.dataset.t));document.querySelectorAll("[data-ph]").forEach(e=>e.placeholder=tr(e.dataset.ph));$("#lang").textContent=lang==="bn"?"EN":"বাং";draw($("#q").value);drawPopular()}
-$("#lang").onclick=()=>{lang=lang==="bn"?"en":"bn";apply()};$("#q").oninput=()=>draw($("#q").value);$("#clear").onclick=()=>{$("#q").value="";draw();$("#q").focus()};$("#close").onclick=()=>$("#detail").close();$("#menu").onclick=()=>$("#nav").classList.toggle("open");$("#nav").querySelectorAll("a").forEach(a=>a.onclick=()=>$("#nav").classList.remove("open"));$("#year").textContent=new Date().getFullYear();apply();if("serviceWorker"in navigator&&location.protocol.startsWith("http"))addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+let lang="bn";
+const $=s=>document.querySelector(s);
+const grid=$("#grid"),results=$("#results");
+const SYNONYMS={
+ "পাসপোর্ট":"passport ই পাসপোর্ট passport আবেদন পাসপোর্ট ফি",
+ "ই পাসপোর্ট":"passport পাসপোর্ট আবেদন",
+ "জন্ম নিবন্ধন":"জন্মনিবন্ধন birth birth registration",
+ "জন্মনিবন্ধন":"জন্ম নিবন্ধন birth birth registration",
+ "সনদ":"সার্টিফিকেট certificate সনদপত্র",
+ "সার্টিফিকেট":"certificate সনদ শিক্ষা বোর্ড",
+ "বোর্ড":"শিক্ষা বোর্ড certificate সার্টিফিকেট",
+ "কৃষক":"কৃষি agriculture ফসল",
+ "ফসল":"কৃষি agriculture কৃষক রোগ পোকা",
+ "চাকরি":"jobs career নিয়োগ",
+ "ট্রেন":"যাতায়াত transport railway টিকিট",
+ "ইংরেজি":"english language ভাষা শিক্ষা"
+};
+function norm(v){
+ return String(v||"").toLocaleLowerCase("bn")
+ .replace(/[।,;:!?()[\]{}"'`~@#$%^&*+=<>/\\|_-]/g," ")
+ .replace(/\s+/g," ").trim();
+}
+function expandQuery(q){
+ let n=norm(q), extra=[];
+ Object.keys(SYNONYMS).forEach(k=>{if(n.includes(norm(k)))extra.push(SYNONYMS[k])});
+ return norm(n+" "+extra.join(" "));
+}
+function card(d){return `<button class="service-card" data-id="${d.id}"><span class="icon">${d.icon}</span><b>${d.title}</b><small>${d.desc}</small><span class="more">বিস্তারিত দেখুন →</span></button>`}
+function render(){
+ grid.innerHTML=DATA.map(card).join("");
+ grid.querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>openDetail(b.dataset.id));
+}
+function search(q){
+ const raw=norm(q);
+ if(!raw){results.innerHTML="";return}
+ const expanded=expandQuery(raw);
+ const terms=expanded.split(" ").filter(Boolean);
+ let found=[];
+ DATA.forEach(d=>{
+   const meta=norm(d.title+" "+d.desc+" "+d.tags);
+   const categoryScore=terms.reduce((n,t)=>n+(meta.includes(t)?1:0),0);
+   if(categoryScore>0) found.push({d,question:"এই বিভাগের সব নির্দেশনা দেখুন",answer:d.desc,score:categoryScore+2});
+   d.items.forEach(it=>{
+     const content=norm(it[0]+" "+it[1]+" "+meta);
+     const score=terms.reduce((n,t)=>n+(content.includes(t)?1:0),0);
+     if(score>0)found.push({d,question:it[0],answer:it[1],score});
+   });
+ });
+ found.sort((a,b)=>b.score-a.score);
+ const unique=[],seen=new Set();
+ found.forEach(x=>{const key=x.d.id+"|"+x.question;if(!seen.has(key)){seen.add(key);unique.push(x)}});
+ results.innerHTML=unique.length?`<p class="search-count">${unique.length}টি প্রাসঙ্গিক ফলাফল পাওয়া গেছে</p>`+unique.slice(0,15).map(x=>`<article class="answer"><small>${x.d.icon} ${x.d.title}</small><b>${x.question}</b><p>${x.answer}</p><button data-open="${x.d.id}">সম্পূর্ণ নির্দেশনা →</button></article>`).join(""):`<div class="no-result"><b>দুঃখিত, এই প্রশ্নের উত্তর এখনো আমাদের তথ্যভান্ডারে নেই।</b><p>অন্য শব্দ দিয়ে খুঁজুন—যেমন “পাসপোর্ট”, “জন্মনিবন্ধন”, “সার্টিফিকেট”। জরুরি বা পরিবর্তনশীল তথ্যের জন্য সরকারি ওয়েবসাইট দেখুন।</p></div>`;
+ results.querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>openDetail(b.dataset.open));
+}
+function openDetail(id){
+ let d=DATA.find(x=>x.id===id);if(!d)return;
+ $("#detailBody").innerHTML=`<div class="detail-icon">${d.icon}</div><h2>${d.title}</h2><p>${d.desc}</p><h3>সাধারণ প্রশ্ন ও উত্তর</h3>${d.items.map((it,i)=>`<details ${i===0?"open":""}><summary>${it[0]}</summary><p>${it[1]}</p></details>`).join("")}<h3>সরকারি ও নির্ভরযোগ্য লিংক</h3><div class="official-links">${d.links.map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${l[0]} ↗</a>`).join("")}</div><p class="disclaimer">নোট: নিয়ম ও ফি পরিবর্তিত হতে পারে। চূড়ান্ত সিদ্ধান্তের আগে সংশ্লিষ্ট সরকারি উৎসে যাচাই করুন। Daily Point BD সরকারি দপ্তর নয়। এখানে NID, পাসপোর্ট নম্বর, OTP বা পাসওয়ার্ড লিখবেন না।</p>`;
+ $("#detail").showModal();
+}
+$("#q").addEventListener("input",e=>search(e.target.value));
+$("#clear").onclick=()=>{$("#q").value="";search("");$("#q").focus()};
+$("#close").onclick=()=>$("#detail").close();
+$("#menu").onclick=()=>$("#nav").classList.toggle("open");
+$("#nav").querySelectorAll("a").forEach(a=>a.onclick=()=>$("#nav").classList.remove("open"));
+$("#lang").onclick=()=>alert("বর্তমানে Daily Point BD বাংলা ভাষায় চালু আছে। ইংরেজি সংস্করণ পরবর্তী আপডেটে যোগ করা হবে।");
+$("#year").textContent=new Date().getFullYear();
+render();
+if("serviceWorker"in navigator&&location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));

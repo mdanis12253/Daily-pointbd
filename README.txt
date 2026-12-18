@@ -1,26 +1,24 @@
-DAILY POINT BD — VERSION 1 (MOBILE READY)
+Daily Point BD V2
+Upload the CONTENTS of this folder to the root of your GitHub repository.
+Files: index.html, styles.css, app.js, manifest.json, sw.js, privacy.html, assets/icon.svg
 
-ফিচার:
-- আধুনিক সবুজ-সাদা, responsive mobile-first ডিজাইন
-- ১২টি বিভাগের হোমপেজ ও category detail popup
-- বাংলা/English switch
-- বিভাগভিত্তিক search
-- জনপ্রিয় সেবার shortcut
-- PWA manifest ও basic offline cache
-- Privacy page
+Features:
+- 12 category cards
+- Search through built-in FAQ content (local browser search; not AI)
+- Detailed guides for passport, birth registration, education certificates, study and agriculture
+- Official source links
+- Mobile responsive layout and PWA manifest/service worker
 
-এটি কার্যকর front-end প্রথম সংস্করণ। এখনো backend/database, admin panel,
-user accounts, live job/weather feeds, maps, AI chatbot, payments, AdSense বা
-AdMob যুক্ত নেই। বিভাগের লেখা প্রাথমিক নমুনা; সরকারি নিয়ম/ফি/জরুরি তথ্য
-মূল উৎসে যাচাই করবেন। বিজ্ঞাপন থেকে আয় নিশ্চিত নয়।
+Important:
+- This version does not submit applications, collect questions, store accounts, or use AI.
+- It has no backend/database. Search matches the included local FAQ content.
+- Government fees/rules can change. Verify with official links.
+- GitHub Pages is suitable for a static information site; do not collect sensitive personal data.
 
-GitHub Pages-এ মোবাইল দিয়ে প্রকাশ:
-1) ZIP extract করুন।
-2) GitHub-এ Public repository তৈরি করুন (যেমন daily-point-bd)।
-3) ZIP-এর সব ফাইল ও assets ফোল্ডার repository root-এ upload করুন।
-4) Commit changes দিন।
-5) Settings > Pages > Deploy from a branch নির্বাচন করুন।
-6) Branch main এবং folder /(root) দিয়ে Save করুন।
-7) প্রকাশিত URL-এ পরীক্ষা করুন।
-index.html root-এ এবং assets ফোল্ডার একইভাবে রাখতে হবে।
-PWA/offline HTTPS hosting-এ কাজ করবে।
+
+V3 UPDATE:
+- Improved Bengali keyword search and common synonym matching.
+- Search results are ranked by relevance.
+- Service worker cache version updated to V3 to reduce old-version caching.
+- This is still a static FAQ website, not a connected generative AI service.
+- Never enter NID, passport number, OTP, password or sensitive documents.
